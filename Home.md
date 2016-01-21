@@ -1,0 +1,1 @@
+Welcome to the turbokrist wiki! Here you can find information on how to use and contribute to turbokrist.
