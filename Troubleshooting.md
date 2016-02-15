@@ -6,4 +6,4 @@ turbokrist is currently in development, and not completely stable. If you encoun
 2. Ensure that you have a suitable version of Java installed. turbokrist requires JRE 6 or above to run.
 3. Ensure that your graphics card drivers are up-to-date, and support OpenCL. If your graphics card drivers do not support OpenCL, you may try using a different OpenCL implementation.
 4. Check for other software updates that may affect turbokrist - including your operating system.
-5. If your problem is still occurring, visit the [bug reporting]() page and follow the instructions to submit a new bug report.
+5. If your problem is still occurring, visit the [bug reporting](https://github.com/apemanzilla/turbokrist/wiki/Bug-reporting) page and follow the instructions to submit a new bug report.
