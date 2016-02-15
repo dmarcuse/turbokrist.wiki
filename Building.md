@@ -21,4 +21,6 @@ Open a terminal in the cloned repository and run the following command.
 
 `./gradlew build`
 
-Browse to `turbokrist-cli/build/distributions`. There you will find two archives containing all the libraries needed and start scripts.
+Browse to `turbokrist-cli/build/libs`. There you will find a .jar file, 'turbokrist-cli.jar'. This is the compiled binary that you need to use turbokrist.
+
+Now that you have it compiled, head over to the [Mining Krist](https://github.com/apemanzilla/turbokrist/wiki/Mining-Krist) page to actually mine some krist!
