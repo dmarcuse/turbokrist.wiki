@@ -1,5 +1,5 @@
 #GPUs
-This is a file where the best settings and expected results for several GPUs is shown, feel free to update this using a PR
+This is a file where the best settings and expected results for several GPUs is shown, feel free to update this.
 #List
 |          GPU         | MH/s |      -w      |
 |         :---:        | :---:|     :---:    |
