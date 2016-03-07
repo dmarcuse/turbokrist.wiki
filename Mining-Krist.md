@@ -34,7 +34,7 @@ Now we must specify what GPUs to use for mining. There are several ways to do th
 
 Finally, we must assign each device type a worksize. The worksize is how many threads are run. The higher, the faster your GPU will mine, to a point. We do this with the `-w` argument. The format is as follows: `-w signature:worksize`. Here's an example: `-w -1312098598:2097152`.
 
-Unfortunately, there is currently no way to automate getting the best worksize for your GPU, so you must do this manually. A good method is this: Take 2^x and start with x = 8. Pass that value as the worksize and keep increasing x until the hashrate does not increase significantly, or you encounter lag or other problems. This is a tedious, but there is currently no better way.
+Unfortunately, there is currently no way to automate getting the best worksize for your GPU, so you must do this manually. A good method is this: Take 2^x and start with x = 8. Pass that value as the worksize and keep increasing x until the hashrate does not increase significantly, or you encounter lag or other problems. This is a bit tedious, but there is currently no better way.
 
 For example, on an AMD R9 390, the best worksize seems to be around 2^24, so passing `-w <sig>:16777216` gives good performance.
 
