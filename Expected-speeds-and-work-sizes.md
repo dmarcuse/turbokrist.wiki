@@ -3,12 +3,13 @@ This is a page where the best settings and expected results for several GPUs is 
 #List
 | GPU                                | Expected Speed | Suggested Worksize |
 | :---:                              | :---:          | :---:              |
-| NVIDIA GeForce GTX 760             | 160-230 MH/s   | 2^20 (1048576)     |
-| NVIDIA GeForce GTX 760 Ti (OEM)    | 140-200 MH/s   | 2^20 (1048576)     |
+| NVIDIA GeForce GTX 760*            | 160-230 MH/s   | 2^20 (1048576)     |
+| NVIDIA GeForce GTX 760 Ti (OEM)*   | 140-200 MH/s   | 2^20 (1048576)     |
 | NVIDIA GeForce GTX 970             | 900-950 MH/s   | 2^24 (16777216)    |
-| AMD Radeon R9 390*                 | 1.1-1.2 GH/s   | 2^24 (16777216)    |
+| AMD Radeon R9 390**                | 1.2-1.4 GH/s   | 2^24 (16777216)    |
 
-*_The proprietary AMD drivers were used. The open-source Linux drivers tend to have much lower speeds._
+*_Speeds are closer to 150 MH/s on Windows, and 200+ MH/s on Linux._
+**_The proprietary AMD drivers were used. The open-source Linux drivers tend to have much lower speeds._
 
 #Warning
 These values can vary from different operating system. Playing with `-w` might still get you a better hash rate.
