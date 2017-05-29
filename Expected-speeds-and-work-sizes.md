@@ -1,6 +1,6 @@
-#GPUs
+# GPUs
 This is a page where the best settings and expected results for several GPUs is shown, feel free to update this.
-#List
+# List
 | GPU                                | Expected Speed | Suggested Worksize |
 | :---:                              | :---:          | :---:              |
 | NVIDIA GeForce GTX 760*            | 160-230 MH/s   | 2^20 (1048576)     |
@@ -12,10 +12,10 @@ This is a page where the best settings and expected results for several GPUs is 
 
 \*\*_The proprietary AMD drivers were used. The open-source Linux drivers tend to have much lower speeds._
 
-#Warning
+# Warning
 These values can vary from different operating system. Playing with `-w` might still get you a better hash rate.
 
-#Info
+# Info
 For GPU use the name showed with `-l`.
 
 For speed use the average speed you are getting.
