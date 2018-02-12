@@ -16,8 +16,8 @@ This is a page where the best settings and expected results for several GPUs is 
 
 \*\*_The proprietary AMD drivers were used. The open-source Linux drivers tend to have much worse OpenCL performance._
 
-# Warning
-These values can vary from different operating system. Playing with `-w` might still get you a better hash rate.
+## Warning
+These values represent other users' experiences. While they generally indicate a good work size to start with, playing with `-w` might still get you a better hash rate.
 
 # Info
 For GPU use the name showed with `-l`.
