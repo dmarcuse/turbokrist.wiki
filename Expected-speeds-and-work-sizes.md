@@ -6,6 +6,8 @@ This is a page where the best settings and expected results for several GPUs is 
 | NVIDIA GeForce GTX 760*            | 160-230 MH/s   | 2^20 (1048576)     |
 | NVIDIA GeForce GTX 760 Ti (OEM)*   | 140-200 MH/s   | 2^20 (1048576)     |
 | NVIDIA GeForce GTX 750 Ti (OC)     | 300-340 MH/s   | 2^20 (1048576)     |
+| NVIDIA GeForce MX 150              | 250-260 MH/S   | 2^20 (1048576)     |
+| Intel(R) HD Graphics 620           | 40-60   MH/S   | 2^20 (1048576)     |
 | NVIDIA GeForce GTX 970             | 900-950 MH/s   | 2^24 (16777216)    |
 | AMD Radeon R9 390**                | 1.2-1.4 GH/s   | 2^24 (16777216)    |
 
