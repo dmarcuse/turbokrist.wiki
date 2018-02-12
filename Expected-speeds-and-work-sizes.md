@@ -10,10 +10,11 @@ This is a page where the best settings and expected results for several GPUs is 
 | Intel(R) HD Graphics 620           | 40-60   MH/S   | 2^20 (1048576)     |
 | NVIDIA GeForce GTX 970             | 900-950 MH/s   | 2^24 (16777216)    |
 | AMD Radeon R9 390**                | 1.2-1.4 GH/s   | 2^24 (16777216)    |
+| AMD Radeon RX580**                 | 1.41-1.44 GH/s | 2^25 (33554432)
 
 \*_Speeds are closer to 150 MH/s on Windows, and 200+ MH/s on Linux._
 
-\*\*_The proprietary AMD drivers were used. The open-source Linux drivers tend to have much lower speeds._
+\*\*_The proprietary AMD drivers were used. The open-source Linux drivers tend to have much worse OpenCL performance._
 
 # Warning
 These values can vary from different operating system. Playing with `-w` might still get you a better hash rate.
